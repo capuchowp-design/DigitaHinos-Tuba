@@ -1,5 +1,5 @@
 // Mude este número a CADA publicação nova no GitHub (v3 -> v4 -> v5...)
-const CACHE_NAME = 'digitahinos-tuba-v13';
+const CACHE_NAME = 'digitahinos-tuba-v14';
 // Áudios da tuba baixados pelo botão "Baixar áudios para usar offline" (index.html).
 // Cache separado e preservado nas atualizações do app: não apagar no activate.
 const AUDIO_CACHE = 'digitahinos-tuba-audios-v1';
